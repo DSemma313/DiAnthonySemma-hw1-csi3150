@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSI 3150 Used Car Dealership</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="usedCars.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Oakland Luxury Motors</h1>
+        <p>Premium Used Cars at Affordable Prices</p>
+    </header>
+
+    <main class="container">
+        <aside class="filter-section">
+            <h3>Filter Inventory</h3>
+            <form id="filterForm">
+                <div class="filter-group">
+                    <label>Year Range</label>
+                    <input type="number" id="minYear" placeholder="Min Year">
+                    <input type="number" id="maxYear" placeholder="Max Year">
+                </div>
+
+                <div class="filter-group">
+                    <label>Make</label>
+                    <div id="makeFilters">
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <label>Max Mileage</label>
+                    <input type="range" id="maxMileage" min="0" max="100000" step="5000">
+                    <span id="mileageValue">Under 100,000 miles</span>
+                </div>
+
+                <div class="filter-group">
+                    <label>Max Price</label>
+                    <input type="number" id="maxPrice" placeholder="Max Price ($)">
+                </div>
+
+                <div class="filter-group">
+                    <label>Color</label>
+                    <div id="colorFilters">
+                    </div>
+                </div>
+
+                <button type="button" id="resetBtn">Reset Filters</button>
+            </form>
+        </aside>
+
+        <section id="carDisplay" class="car-grid">
+        </section>
+    </main>
+
+
+
+</body>
+
+</html>
